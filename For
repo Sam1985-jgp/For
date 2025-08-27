@@ -1,0 +1,18 @@
+inicio = int(input("Digite o início do intervalo: "))
+fim = int(input("Digite o fim do intervalo: "))
+
+soma_pares = 0
+tem_par = False
+
+for i in range(inicio, fim + 1):
+    if i % 2 == 0:
+        soma_pares += i
+        tem_par = True
+    else:
+        print(f"{i} não é par")
+
+if tem_par:
+    print(f"\nA soma dos números pares é: {soma_pares}")
+else:
+    print("\nNão há números pares no intervalo.")
+# Programa para somar números pares em um intervalo fornecido pelo usuário.
